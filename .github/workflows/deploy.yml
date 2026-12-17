@@ -16,7 +16,7 @@ concurrency:
 
 jobs:
   build:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04  # Playwright 1.57 has no ubuntu-26.04 support yet
     steps:
       - name: Checkout
         uses: actions/checkout@v4
